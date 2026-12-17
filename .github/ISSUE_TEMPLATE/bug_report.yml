@@ -1,0 +1,25 @@
+name: Guidance problem
+description: Report an error, broken link or unclear workflow instruction.
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Affected guidance
+      description: Give the file, heading and release or commit if known.
+      placeholder: templates/brief.md, Implementation brief
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What went wrong?
+      description: Describe the problem and the steps or instructions that led to it. Remove secrets and personal data.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected guidance
+      description: Explain what you expected to happen or suggest clearer wording.
+    validations:
+      required: true

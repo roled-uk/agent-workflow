@@ -1,0 +1,22 @@
+name: Guidance suggestion
+description: Suggest an improvement to the guidance, prompts or templates.
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What problem would this solve?
+      description: Describe the workflow need without including secrets or personal data.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Explain the suggestion and which guidance, prompt or template it would affect.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Mention any existing guidance or simpler approach you considered.

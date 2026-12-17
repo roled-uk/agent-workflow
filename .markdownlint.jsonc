@@ -1,0 +1,6 @@
+{
+  // Guidance paragraphs, tables and command examples use long lines.
+  "MD013": false,
+  // Templates use angle-bracket placeholders such as <command> and <date>.
+  "MD033": false
+}

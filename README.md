@@ -1,5 +1,7 @@
 # A two-agent development workflow
 
+[![CI](https://github.com/roled-uk/agent-workflow/actions/workflows/ci.yml/badge.svg)](https://github.com/roled-uk/agent-workflow/actions/workflows/ci.yml) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+
 This repository describes one developer's way to use Claude Code as a manager and Codex CLI as a developer. Claude plans a bounded task, gives Codex a self-contained brief, reviews the actual changes, runs checks and commits. Codex implements the brief and reports what it could not do. Only one agent writes in a project at a time.
 
 ## Why
@@ -43,3 +45,11 @@ You need Claude Code and Codex CLI, including `codex exec`, configured for your 
 5. Fill in project-specific conventions and checks, then try a small task with the [brief](templates/brief.md). Adjust the instructions as you learn. Do not paste secrets into instructions, briefs or reports.
 
 Paths in the templates are placeholders. Existing project instructions and the human's directions take precedence over this method. Choose an isolated workspace and appropriate permissions; a sandbox does not replace review.
+
+## Contributing
+
+See [the contributing guide](CONTRIBUTING.md) for proposing guidance changes and running the documentation checks.
+
+## Security
+
+Report vulnerabilities privately as described in [the security policy](SECURITY.md).
